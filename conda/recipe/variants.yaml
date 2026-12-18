@@ -1,0 +1,50 @@
+# the build variants: cpu, and cuda (cpu + gpu) on linux
+#
+# Copyright (c) 2026 California Institute of Technology, MIT License; see LICENSE
+
+c_compiler:
+  - if: linux
+    then: gcc
+  - if: osx
+    then: clang
+c_compiler_version:
+  - if: linux
+    then: "14"
+  - if: osx
+    then: "19"
+cxx_compiler:
+  - if: linux
+    then: gxx
+  - if: osx
+    then: clangxx
+cxx_compiler_version:
+  - if: linux
+    then: "14"
+  - if: osx
+    then: "19"
+fortran_compiler:
+  - gfortran
+fortran_compiler_version:
+  - "14"
+c_stdlib:
+  - if: linux
+    then: sysroot
+  - if: osx
+    then: macosx_deployment_target
+c_stdlib_version:
+  - if: linux
+    then: "2.17"
+  - if: osx
+    then: "11.0"
+
+cuda_compiler:
+  - cuda-nvcc
+cuda_compiler_version:
+  - None
+  - if: linux
+    then: "12.9"
+
+python:
+  - "3.11"
+  - "3.12"
+  - "3.13"
