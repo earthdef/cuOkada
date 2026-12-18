@@ -67,8 +67,11 @@ def test_triangles():
 
 
 def test_finite_differences():
-    # the strain against central differences of the displacement, below the surface
+    # the strain against central differences of the displacement, below the surface; dips up to
+    # 80, as the differences magnify the digits near-vertical patches lose (test_single_steep)
+    rng = numpy.random.default_rng(4)
     P = patches(5, rng)
+    P[:, 6] = numpy.minimum(P[:, 6], 80.0)
     obs = stations(rng, 100, depth=8.0)
     obs[:, 2] = numpy.minimum(obs[:, 2], -1e-3)
     h = 1e-5
