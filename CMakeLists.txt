@@ -3,7 +3,7 @@
 # Copyright (c) 2026 California Institute of Technology, MIT License; see LICENSE
 
 cmake_minimum_required(VERSION 3.24)
-project(cuokada VERSION 0.1.0 LANGUAGES CXX)
+project(cuokada VERSION 0.1.1 LANGUAGES CXX)
 
 option(CUOKADA_CUDA "build the cuda backend" ON)
 option(CUOKADA_FAST_MATH "fast math in the single precision cuda kernels" ON)

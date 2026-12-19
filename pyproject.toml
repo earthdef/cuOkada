@@ -4,7 +4,7 @@ build-backend = "scikit_build_core.build"
 
 [project]
 name = "cuokada"
-version = "0.1.0"
+version = "0.1.1"
 description = "Elastic dislocation Green's functions on the cpu and the gpu: Okada rectangles (half space) and Nikkhoo-Walter triangles (full or half space)"
 readme = "README.md"
 license = { text = "MIT" }

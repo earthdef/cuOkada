@@ -6,7 +6,7 @@ schema_version: 1
 
 context:
   name: cuokada
-  version: "0.1.0"
+  version: "0.1.1"
   # cuda builds get a higher build number so that they are preferred where the
   # __cuda virtual package (an NVIDIA driver) is available; cpu builds otherwise
   build_number: ${{ 100 if cuda_compiler_version != "None" else 0 }}
