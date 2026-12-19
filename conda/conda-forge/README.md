@@ -7,7 +7,7 @@ global pinning) are defined by conda-forge.
 
 For each release:
 
-1. tag the release, e.g., `git tag v0.1.0 && git push origin v0.1.0`;
+1. tag the release, e.g., `git tag v0.1.1 && git push origin v0.1.1`;
 2. update `version` in `recipe.yaml` (the same as `project(... VERSION ...)` in CMakeLists.txt
    and `version` in pyproject.toml);
 3. update `sha256` with
