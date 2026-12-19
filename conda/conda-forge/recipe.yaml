@@ -19,7 +19,7 @@ package:
 
 source:
   url: https://github.com/earthdef/cuOkada/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 0000000000000000000000000000000000000000000000000000000000000000
+  sha256: 93ead6176b661f23a3cb3144fc1ef4bed32211781827d0fad0f497abd91b2cac
 
 build:
   number: ${{ build_number }}
