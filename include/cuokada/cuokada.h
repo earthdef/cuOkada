@@ -99,7 +99,8 @@ CUOKADA_API int cuokada_cuda_tri_strain_pairs_f(const float *obs, const float *s
 /* whether the library has the cuda backend */
 CUOKADA_API int cuokada_has_cuda(void);
 
-/* gpu memory, for codes without cuda arrays of their own; each returns its cudaError_t */
+/* gpu memory, for codes without cuda arrays of their own; each returns its cudaError_t, and
+   device_count finds 0 devices, not an error, without a gpu or a driver */
 CUOKADA_API int cuokada_cuda_device_count(int *count);
 CUOKADA_API int cuokada_cuda_set_device(int device);
 CUOKADA_API int cuokada_cuda_get_device(int *device);

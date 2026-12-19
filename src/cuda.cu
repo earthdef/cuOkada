@@ -103,7 +103,16 @@ extern "C" {
 
 int cuokada_has_cuda(void) { return 1; }
 
-int cuokada_cuda_device_count(int * count) { return cudaGetDeviceCount(count); }
+// no gpu or no driver: no devices, as in the cpu build
+int cuokada_cuda_device_count(int * count) {
+    cudaError_t status = cudaGetDeviceCount(count);
+    if (status == cudaErrorNoDevice || status == cudaErrorInsufficientDriver) {
+        cudaGetLastError();
+        *count = 0;
+        return 0;
+    }
+    return status;
+}
 
 int cuokada_cuda_set_device(int device) { return cudaSetDevice(device); }
 
